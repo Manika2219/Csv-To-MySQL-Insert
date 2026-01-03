@@ -1,0 +1,11 @@
+book_no,title,sub_code,author,publisher,status,yop,price
+DS101,Deep Learning,DS,Ian Goodfellow,TechPress,A,2016,850
+AI202,AI Revolution,AI,Nick Bostrom,FutureBooks,A,2014,920
+CY303,Cyber Defense,CY,Bruce Schneier,SecurePub,A,2018,780
+AR404,Virtual Worlds,AR,Jane McGonigal,VRMedia,A,2021,1050
+SP505,Space Odyssey,SP,Arthur Clarke,GalaxyPrint,A,1968,650
+DS606,Data Mining,DS,Jiawei Han,InfoTech,A,2011,890
+AI707,Machine Minds,AI,Pedro Domingos,AIWorks,A,2015,950
+CY808,Blockchain Basics,CY,Andreas Antonopoulos,CryptoPub,A,2017,800
+AR909,Augmented Future,AR,Tom Furness,VisionPress,A,2020,1100
+SP010,Journey to Mars,SP,Elon Musk,SpacePrint,A,2025,1200
